@@ -5,3 +5,5 @@ A única alteração visual solicitada nesta versão é a inclusão da logo ofic
 O card abaixo permanece com o monograma MK original. Não há logo no menu superior. O texto “Ideias que ganham forma” foi mantido.
 
 Para publicar: substitua os arquivos do repositório pelo conteúdo desta pasta, mantendo a pasta assets, e faça o commit no GitHub.
+
+Logo oficial PNG aplicada com transparência: símbolo circular completo, preservando a frase “DESIGN QUE TRANSFORMA IDEIAS EM IMAGENS”. O ícone pequeno do cabeçalho foi mantido ao lado do nome; o card inferior continua com MK.

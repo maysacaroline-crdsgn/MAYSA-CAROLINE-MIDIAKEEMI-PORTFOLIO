@@ -21,19 +21,19 @@
 
 /* Aplicação correta da logo: pequena no cabeçalho e símbolo circular no espaço vazio do hero. */
 .wordmark{display:inline-flex;align-items:center;gap:9px}
-.wordmark-icon{width:29px;height:29px;flex:0 0 29px;display:block;object-fit:cover;border-radius:50%;background:transparent}
+.wordmark-icon{width:19px;height:19px;flex:0 0 19px;display:block;object-fit:contain;border-radius:50%;background:transparent}
 .wordmark-name{display:inline-flex;align-items:flex-start;gap:0;color:inherit}
 .hero{grid-template-columns:1.05fr .95fr;align-items:center}
 .hero-art{grid-column:1;grid-row:1;position:relative;z-index:1;min-height:875px;height:auto;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:55px}
 .hero-copy{grid-column:2;grid-row:1;position:relative;z-index:1}
 .hero-logo-stage{width:100%;height:470px;display:flex;align-items:center;justify-content:center;overflow:hidden;flex:0 0 470px;position:relative;z-index:2;background:transparent}
-.hero-logo-display{display:block;width:min(100%,430px);height:430px;max-width:100%;max-height:100%;object-fit:contain;object-position:center;background:transparent;border:0;border-radius:50%}
+.hero-logo-display{display:block;width:min(100%,470px);height:470px;max-width:100%;max-height:100%;object-fit:contain;object-position:center;background:transparent;border:0;border-radius:50%}
 .hero-card{width:280px;height:350px;flex:0 0 350px;margin:0;position:relative;z-index:3}
 .hero-card .monogram{font:500 82px/.95 'Space Grotesk';letter-spacing:-.12em;margin:5px 0 10px;color:#eee}
 .hero-art .orbit{top:420px;z-index:0}
 @media(max-width:800px){
  .topbar{padding:0 6vw}
- .wordmark-icon{width:26px;height:26px;flex-basis:26px}
+ .wordmark-icon{width:18px;height:18px;flex-basis:18px}
  .hero{grid-template-columns:1fr;padding:55px 8vw 45px;min-height:auto}
  .hero-art{grid-column:1;grid-row:1;min-height:0;height:auto;gap:28px;margin:0 0 25px}
  .hero-logo-stage{width:100%;height:auto;aspect-ratio:1.29;flex:0 0 auto}
