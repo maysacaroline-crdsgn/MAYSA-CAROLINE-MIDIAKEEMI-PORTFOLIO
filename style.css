@@ -16,3 +16,11 @@
 .intro-showcase{width:min(100%,760px);margin:28px auto 10px;display:flex;justify-content:center;align-items:center}
 .intro-showcase img{display:block;width:100%;height:auto;max-height:760px;object-fit:contain;filter:drop-shadow(0 22px 48px #7d3de533)}
 @media(max-width:700px){.intro-showcase{width:100%;margin:18px auto 4px}.intro-showcase img{max-height:none}}
+
+
+/* Correção da aplicação da logo original, preservando a estrutura existente. */
+.corner-logo{left:10px;top:8px;width:30px;height:30px}
+.corner-logo img{width:100%;height:100%;object-fit:contain;background:transparent;border-radius:50%}
+.hero-logo-stage{height:440px;overflow:visible}
+.hero-logo-display{width:190px;height:190px;max-width:190px;max-height:190px;object-fit:contain;background:transparent;border-radius:50%;filter:drop-shadow(0 10px 25px #0008)}
+@media(max-width:800px){.corner-logo{width:27px;height:27px;left:8px;top:8px}.hero-logo-stage{height:min(78vw,360px)}.hero-logo-display{width:150px;height:150px;max-width:150px;max-height:150px}}
