@@ -1,23 +1,7 @@
-SITE PORTFÓLIO — MAYSA CAROLINE / MÍDIAKEEMI
+MÍDIAKEEMI — atualização pontual da página inicial
 
-O site estático está pronto para publicação. Não precisa de Canva para funcionar.
+A única alteração visual solicitada nesta versão é a inclusão da logo oficial escura (assets/logo-midiakeemi-original.png) no espaço vazio superior esquerdo do destaque inicial.
 
-ARQUIVOS
-- index.html: estrutura e conteúdo
-- style.css: identidade visual e responsividade
-- script.js: filtros, visualização ampliada e menu mobile
-- assets/: imagens exportadas das páginas do portfólio PDF
+O card abaixo permanece com o monograma MK original. Não há logo no menu superior. O texto “Ideias que ganham forma” foi mantido.
 
-PUBLICAR PELO GITHUB PAGES (GRATUITO)
-1. Entre em https://github.com e crie um repositório público chamado "midiakeemi".
-2. Envie todos os arquivos desta pasta para a raiz do repositório (index.html, style.css, script.js e pasta assets).
-3. No repositório, abra Settings > Pages.
-4. Em Build and deployment, escolha Deploy from a branch.
-5. Selecione a branch main e a pasta /(root), depois Save.
-6. Aguarde a publicação. O endereço ficará no formato https://SEU-USUARIO.github.io/midiakeemi/.
-
-OBSERVAÇÕES
-- Os trabalhos exibidos são páginas de projetos do PDF de portfólio fornecido, usadas como uma seleção inicial.
-- Os arquivos originais do Canva não foram alterados.
-- Antes de divulgar, confira se todos os projetos exibidos podem ser publicados e se os contatos estão corretos.
-- Para usar domínio próprio, configure-o depois em Settings > Pages > Custom domain.
+Para publicar: substitua os arquivos do repositório pelo conteúdo desta pasta, mantendo a pasta assets, e faça o commit no GitHub.

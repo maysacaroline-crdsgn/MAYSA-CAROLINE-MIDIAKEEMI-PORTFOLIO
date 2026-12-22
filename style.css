@@ -24,3 +24,24 @@
 .hero-logo-stage{width:100%;height:470px;display:flex;align-items:center;justify-content:center;overflow:hidden;flex:none}
 .hero-logo-display{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;background:transparent;border-radius:0}
 @media(max-width:800px){.corner-logo{width:27px;height:27px;left:8px;top:8px}.hero-logo-stage{width:100%;height:470px;display:flex;align-items:center;justify-content:center;overflow:hidden;flex:none}.hero-logo-display{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;background:transparent;border-radius:0}}
+
+
+/* Ajuste pontual do hero: logo oficial escura somente no espaço superior esquerdo. */
+.corner-logo{display:none!important}
+.hero{min-height:670px;padding:55px 7vw 70px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;position:relative;overflow:hidden}
+.hero-art{grid-column:1;grid-row:1;position:relative;z-index:1;min-height:875px;height:auto;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:55px}
+.hero-copy{grid-column:2;grid-row:1;position:relative;z-index:1}
+.hero-logo-stage{width:100%;height:470px;display:flex;align-items:center;justify-content:center;overflow:hidden;flex:0 0 470px;position:relative;z-index:2;background:transparent}
+.hero-logo-display{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center;background:transparent;border:0;border-radius:0}
+.hero-card{width:280px;height:350px;flex:0 0 350px;margin:0;position:relative;z-index:3}
+.hero-card .monogram{font:500 82px/.95 'Space Grotesk';letter-spacing:-.12em;margin:5px 0 10px;color:#eee}
+.hero-art .orbit{top:420px;z-index:0}
+@media(max-width:800px){
+ .hero{grid-template-columns:1fr;padding:55px 8vw 45px;min-height:auto}
+ .hero-art{grid-column:1;grid-row:1;min-height:0;height:auto;gap:28px;margin:0 0 25px}
+ .hero-logo-stage{width:100%;height:auto;aspect-ratio:1.29;flex:0 0 auto}
+ .hero-logo-display{width:100%;height:100%;object-fit:contain}
+ .hero-copy{grid-column:1;grid-row:2}
+ .hero-card{transform:scale(.88) rotate(5deg);transform-origin:top center;margin-bottom:-42px}
+ .hero-art .orbit{top:34%;}
+}
