@@ -21,3 +21,5 @@ OBSERVAÇÕES
 - Os arquivos originais do Canva não foram alterados.
 - Antes de divulgar, confira se todos os projetos exibidos podem ser publicados e se os contatos estão corretos.
 - Para usar domínio próprio, configure-o depois em Settings > Pages > Custom domain.
+
+Logo oficial: assets/logo-midiakeemi-oficial.webp (imagem original fornecida pela cliente).
